@@ -1,7 +1,7 @@
 :root {
-    --page-bg : linear-gradient(46deg,rgba(33, 33, 33, 1) 0%, rgba(14, 14, 14, 1) 100%);
+    --page-bg : linear-gradient(46deg,rgb(15, 15, 15) 0%, rgba(14, 14, 14, 1) 100%);
 
-    --card-bg : linear-gradient(90deg,rgba(33, 33, 33, 1) 0%, rgba(19, 19, 19, 1) 50%);
+    --card-bg : linear-gradient(-90deg,rgba(33, 33, 33, 1) 0%, rgba(19, 19, 19, 1) 50%);
     --card-radius : 1.5rem;
 
     --text : #fff;
@@ -9,6 +9,7 @@
 
     --text-overline-size: 0.75rem;
     --text-subtitle-size: .875rem;
+    --text-title-size: 1.15rem;
 
 }
 
@@ -16,6 +17,15 @@
 * {
     padding: 0;
     margin: 0;
+}
+
+
+/* start static styles */
+body {
+    min-height: 100vh;
+    font-family: vazirmatn;
+
+    background: var(--page-bg);
 }
 
 .container {
@@ -26,19 +36,34 @@
 .cards {
     background: var(--card-bg);
     position: relative;
-    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    /* box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px; */
     border-radius: var(--card-radius);
+    overflow: hidden;
+    padding: 20px;
+    
+}
+
+.cards::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url(/assets/imgs/cards-bg.webp);
+    z-index: 0;
+    background-blend-mode: overlay;
+    opacity: 0.2;
 }
 
 .text-overline {
     color: var(--text-muted);
     font-weight: 400;
     font-size: var(--text-overline-size);
+    z-index: 1;
 }
 
 .text-subtitle {
     color: var(--text-muted);
     font-size: var(--text-subtitle-size);
+    z-index: 1;
 }
 
 
@@ -56,7 +81,7 @@
     content: '';
     position: absolute;
     inset: 0;
-    z-index: 1;
+    z-index: 2;
 
 }
 
@@ -64,12 +89,31 @@
     opacity: 0.8;
 }
 
-body {
-    min-height: 100vh;
-    font-family: vazirmatn;
-
-    background: var(--page-bg);
+.cards-title {
+    text-decoration: none;
+    color: #fff;
+    font-size: var(--text-title-size);
+    margin-top: 5px;
 }
+
+.cards-flex {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cards-title-box {
+    width: 100%;
+}
+
+.cards-img-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* end static styles */
 
 
 /* start header  */
@@ -117,6 +161,7 @@ nav a:hover {
 /* end header  */
 
 /* start main  */
+
 .cards-grid {
     margin-top: 40px;
     display: grid;
@@ -130,11 +175,12 @@ nav a:hover {
     gap: 15px;
 }
 
+/* start profile-card  */
 .profile-card {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 30px;
+    padding: 30px !important;
     gap: 20px;
     grid-area: profile-card;
 }
@@ -144,6 +190,7 @@ nav a:hover {
     display: flex;
     align-items: center;
     justify-content: center;
+    z-index: 1;
 }
 
 .profile-card-img img {
@@ -153,6 +200,7 @@ nav a:hover {
 
 .profile-card-content {
     width: 60%;
+    z-index: 1;
 }
 
 
@@ -163,10 +211,13 @@ nav a:hover {
     margin-bottom: 0.5rem;
     text-decoration: none;
 }
+/* end profile-card  */
 
+/* start more-about-card */
 .more-about-card {
     grid-area: more-about-card;
 }
+/* end more-about-card */
 
 .projects-card {
     grid-area: projects-card;
