@@ -29,7 +29,7 @@ body {
 }
 
 .container {
-    width: 70%;
+    width: 75%;
     margin: 0 auto;
 }
 
@@ -219,21 +219,90 @@ nav a:hover {
 }
 /* end more-about-card */
 
+/* start projects card  */
 .projects-card {
     grid-area: projects-card;
 }
+/* end projects card  */
 
+/* start blog card  */
 .blog-card {
     grid-area: blog-card;
 }
+/* end blog card  */
 
+/* start services card  */
 .services-card {
     grid-area: services-card;
 }
 
+.service-item-box {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 30px;
+}
+/* end services card  */
+
+/* start social card  */
 .socials-card {
     grid-area: socials-card;
 }
+
+.social-icon-box {
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 1.25rem;
+    border-radius: 2rem;
+    border: solid 1px #6e6e6e19;
+    background: var(--card-bg);
+    margin-bottom: 1rem;
+    
+}
+
+.social-icon-box a {
+    color: #fff;
+    text-decoration: none;
+    padding: 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 55%;
+    border: solid 1px #6e6e6e19;
+    box-shadow: -3px 3px 27px -8px rgba(0, 0, 0, 0.476);
+    transition-duration: 0.4s;
+    position: relative;
+    overflow: hidden;
+}
+
+.social-icon-box a::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--card-bg);
+    transition-duration: 0.4s;
+}
+
+.social-icon-box a:hover::before {
+    opacity: 0;
+}
+
+.social-icon-box a:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+.social-icon-box a i,
+.social-icon-box a svg {
+    font-size: 32px;
+    width: 32px;
+    height: 32px;
+    z-index: 2;
+}
+/* end social card  */
 
 .statistics-card {
     grid-area: statistics-card;
