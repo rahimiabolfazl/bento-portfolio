@@ -17,7 +17,7 @@
         <link rel="stylesheet" href="./assets/fonts/fonts.css" />
 
         <!-- link icons  -->
-        <script src="https://kit.fontawesome.com/93cab9a7fd.js" crossorigin="anonymous"></script>
+        <!-- <script src="https://kit.fontawesome.com/93cab9a7fd.js" crossorigin="anonymous"></script> -->
     </head>
 
     <body>
@@ -28,7 +28,7 @@
                     <a href="index.html" class="logo">
                         <img src="./assets/imgs/logo.webp" alt="Bento-logo" />
                     </a>
-                    <nav aria-label="منوی اصلی">
+                    <nav class="nav-box" aria-label="منوی اصلی">
                         <a href="index.html">خانه</a>
                         <a href="">درباره من</a>
                         <a href="">پروژه ها</a>
@@ -46,26 +46,19 @@
                 <div class="container cards-grid">
                     <!-- start profile card  -->
                     <article class="profile-card cards">
-                        <div class="profile-card-img">
-                            <img
-                                src="./assets/imgs/Bento-portfolio.webp"
-                                alt="profile image"
-                            />
-                        </div>
                         <div class="profile-card-content">
                             <h5 class="text-overline">یک طراح وب</h5>
-                            <h1>
-                                <a href="" class="card-link">ابوالفضل رحیمی</a>
-                            </h1>
+                            <h1>ابوالفضل رحیمی</h1>
 
                             <p class="text-subtitle">
                                 من یک طراح وب ساکن تهران هستم.
                             </p>
-                            <a href="#" class="card-btn">
+                        </div>
+                        <div class="profile-card-img">
+                            <a href="" class="card-link">
                                 <img
-                                    src="./assets/icons/dash-dash.svg"
-                                    alt="icon"
-                                    width="40px"
+                                    src="./assets/imgs/Bento-portfolio.webp"
+                                    alt="profile image"
                                 />
                             </a>
                         </div>
@@ -93,7 +86,6 @@
                             <img
                                 src="./assets/icons/dash-dash.svg"
                                 alt="icon"
-                                width="40px"
                             />
                         </a>
                     </article>
@@ -120,14 +112,13 @@
                             <img
                                 src="./assets/icons/dash-dash.svg"
                                 alt="icon"
-                                width="40px"
                             />
                         </a>
                     </article>
                     <!-- end projects card -->
 
                     <!-- start blog card  -->
-                    <article class="blog-card cards cards-flex"">
+                    <article class="blog-card cards cards-flex">
                         <div class="cards-img-box">
                             <img
                                 src="./assets/imgs/gfonts.png"
@@ -147,7 +138,6 @@
                             <img
                                 src="./assets/icons/dash-dash.svg"
                                 alt="icon"
-                                width="40px"
                             />
                         </a>
                     </article>
@@ -155,11 +145,27 @@
 
                     <!-- start services card  -->
                     <article class="services-card cards cards-flex">
-                        <div class="service-item-box ">
-                          <img src="./assets/icons/Logo Design.webp" alt="Logo Design icon" width="48px">
-                          <img src="./assets/icons/UIUX Design.webp" alt="UIUX Design icon" width="48px">
-                          <img src="./assets/icons/Website Design.webp" alt="Website Design icon" width="48px">
-                          <img src="./assets/icons/Web Development.webp" alt="Web Development icon" width="48px">
+                        <div class="service-item-box">
+                            <img
+                                src="./assets/icons/Logo Design.webp"
+                                alt="Logo Design icon"
+                                width="48px"
+                            />
+                            <img
+                                src="./assets/icons/UIUX Design.webp"
+                                alt="UIUX Design icon"
+                                width="48px"
+                            />
+                            <img
+                                src="./assets/icons/Website Design.webp"
+                                alt="Website Design icon"
+                                width="48px"
+                            />
+                            <img
+                                src="./assets/icons/Web Development.webp"
+                                alt="Web Development icon"
+                                width="48px"
+                            />
                         </div>
                         <div class="cards-title-box">
                             <h5 class="text-overline">تخصص من</h5>
@@ -173,7 +179,6 @@
                             <img
                                 src="./assets/icons/dash-dash.svg"
                                 alt="icon"
-                                width="40px"
                             />
                         </a>
                     </article>
@@ -182,12 +187,12 @@
                     <!-- start social crad  -->
                     <article class="socials-card cards cards-flex">
                         <div class="social-icon-box">
-                          <a href="#" aria-label="instagram">
-                            <i class="fa-brands fa-instagram"></i>
-                          </a>
-                          <a href="#" aria-label="x-twitter">
-                            <i class="fa-brands fa-x-twitter"></i>
-                          </a>
+                            <a href="#" aria-label="instagram">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="#" aria-label="x-twitter">
+                                <i class="fa-brands fa-x-twitter"></i>
+                            </a>
                         </div>
                         <div class="cards-title-box">
                             <h5 class="text-overline">با من در ارتباط باش</h5>
@@ -197,62 +202,80 @@
                             <img
                                 src="./assets/icons/dash-dash.svg"
                                 alt="icon"
-                                width="40px"
                             />
                         </a>
                     </article>
                     <!-- end social crad  -->
 
+                    <!-- start statistics card  -->
                     <article class="statistics-card cards">
-                        <div class="profile-card-img">
-                            <img
-                                src="./assets/imgs/Bento-portfolio.webp"
-                                alt=""
-                            />
+                        <div class="statistics-card-item">
+                            <span>۰۷</span>
+                            <p>سال سابقه کاری</p>
                         </div>
-                        <div class="profile-card-content">
-                            <h5 class="text-overline">یک طراح وب</h5>
-                            <h1>ابوالفضل رحیمی</h1>
-                            <a href="" class="card-link"></a>
-                            <p class="text-subtitle">
-                                من یک طراح وب ساکن تهران هستم.
-                            </p>
-                            <a href="#" class="card-btn">
-                                <img
-                                    src="./assets/icons/dash-dash.svg"
-                                    alt=""
-                                    width="40px"
-                                />
-                            </a>
+                        <div class="statistics-card-item">
+                            <span>۱۲۵+</span>
+                            <p>مشتریان از سراسر جهان</p>
+                        </div>
+                        <div class="statistics-card-item">
+                            <span>۲۱۰+</span>
+                            <p>پروژه انجام‌شده</p>
                         </div>
                     </article>
+                    <!-- end statistics card  -->
 
+                    <!-- start work together card -->
                     <article class="work-together-card cards">
-                        <div class="profile-card-img">
-                            <img
-                                src="./assets/imgs/Bento-portfolio.webp"
-                                alt=""
-                            />
-                        </div>
-                        <div class="profile-card-content">
-                            <h5 class="text-overline">یک طراح وب</h5>
-                            <h1>ابوالفضل رحیمی</h1>
-                            <a href="" class="card-link"></a>
-                            <p class="text-subtitle">
-                                من یک طراح وب ساکن تهران هستم.
-                            </p>
-                            <a href="#" class="card-btn">
-                                <img
-                                    src="./assets/icons/dash-dash.svg"
-                                    alt=""
-                                    width="40px"
-                                />
+                        <img
+                            src="./assets/imgs/icon2.png"
+                            alt="Decorative Icon"
+                        />
+                        <h2>
+                            <a href="" class="card-link">
+                                بیایید
+                                <br />
+                                <span>با هم همکاری </span>
+                                کنیم.
                             </a>
-                        </div>
+                        </h2>
+                        <a href="#" class="card-btn">
+                            <img
+                                src="./assets/icons/dash-dash.svg"
+                                alt="icon"
+                            />
+                        </a>
                     </article>
+                    <!-- end work together card -->
                 </div>
             </section>
         </main>
         <!-- end main  -->
+
+        <!-- start footer  -->
+        <footer>
+            <div class="container footer-content-box">
+                <a href="index.html" class="logo">
+                    <img src="./assets/imgs/logo.webp" alt="Bento-logo" />
+                </a>
+                <ul class="footer-nav nav-box">
+                    <li>
+                        <a href="#">خانه</a>
+                    </li>
+                    <li>
+                        <a href="#">درباره من</a>
+                    </li>
+                    <li>
+                        <a href="#">پروژه ها</a>
+                    </li>
+                    <li>
+                        <a href="#">ارتباط با من</a>
+                    </li>
+                </ul>
+                <p>
+                    تمامی حقوق این وب سایت محفوظ می باشد.
+                </p>
+            </div>
+        </footer>
+        <!-- end footer  -->
     </body>
 </html>

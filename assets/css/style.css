@@ -2,6 +2,7 @@
     --page-bg : linear-gradient(46deg,rgb(15, 15, 15) 0%, rgba(14, 14, 14, 1) 100%);
 
     --card-bg : linear-gradient(-90deg,rgba(33, 33, 33, 1) 0%, rgba(19, 19, 19, 1) 50%);
+    --inner-card-bg : linear-gradient(-90deg,rgba(33, 33, 33, 1) 0%, rgba(19, 19, 19, 1) 50%); 
     --card-radius : 1.5rem;
 
     --text : #fff;
@@ -31,6 +32,21 @@ body {
 .container {
     width: 75%;
     margin: 0 auto;
+}
+
+.nav-box a {
+    text-decoration: none;
+    color: var(--text-muted);
+    margin: 0 10px;
+    padding: 5px 10px;
+    font-size: 0.875rem;
+    opacity: 0.8;
+    transition-duration: 0.3s;
+}
+
+.nav-box a:hover {
+    color: var(--text);
+    opacity: 1;
 }
 
 .cards {
@@ -77,11 +93,15 @@ body {
     z-index: 3;
 }
 
+.card-link {
+    position: static;
+}
+
 .card-link::after {
     content: '';
     position: absolute;
     inset: 0;
-    z-index: 2;
+    z-index: 3;
 
 }
 
@@ -129,21 +149,6 @@ body {
     width: 120px;
 }
 
-nav a {
-    text-decoration: none;
-    color: var(--text-muted);
-    margin: 0 10px;
-    padding: 5px 10px;
-    font-size: 0.875rem;
-    opacity: 0.8;
-    transition-duration: 0.3s;
-}
-
-nav a:hover {
-    color: var(--text);
-    opacity: 1;
-}
-
 .btn-talk {
     text-decoration: none;
     color: var(--text);
@@ -162,8 +167,11 @@ nav a:hover {
 
 /* start main  */
 
+main {
+    margin: 5rem 0;
+}
+
 .cards-grid {
-    margin-top: 40px;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     grid-template-rows: auto;
@@ -204,7 +212,7 @@ nav a:hover {
 }
 
 
-.profile-card-content h1 a{
+.profile-card-content h1 {
     color: var(--text);
     font-size: 2.25rem;
     font-weight: 900;
@@ -258,7 +266,7 @@ nav a:hover {
     padding: 1.25rem;
     border-radius: 2rem;
     border: solid 1px #6e6e6e19;
-    background: var(--card-bg);
+    background: var(--inner-card-bg);
     margin-bottom: 1rem;
     
 }
@@ -282,7 +290,7 @@ nav a:hover {
     content: '';
     position: absolute;
     inset: 0;
-    background: var(--card-bg);
+    background: var(--inner-card-bg);
     transition-duration: 0.4s;
 }
 
@@ -304,12 +312,92 @@ nav a:hover {
 }
 /* end social card  */
 
+/* start statistics card */
 .statistics-card {
     grid-area: statistics-card;
+    display: flex;
+    justify-content: space-around;
 }
 
+.statistics-card-item {
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: var(--inner-card-bg);
+    border-radius: 2rem;
+    padding: 2rem 1.5rem;
+    border: solid 1px #6e6e6e19;
+}
+
+.statistics-card-item span {
+    color: var(--text);
+    font-size: 2rem;
+    font-weight: 800;
+    display: block;
+    margin-bottom: .5rem;
+}
+
+.statistics-card-item p {
+    color: var(--text-muted);
+    font-size: var(--text-subtitle-size);
+    width: 75%;
+    text-align: center;
+    
+}
+/* end statistics card */
+
+/* start work together card */
 .work-together-card {
     grid-area: work-together-card;
+    display: flex;
+    align-items: end;
+    justify-content: start;
 }
 
+
+.work-together-card h2 a {
+    display: block;
+    text-decoration: none;
+    color: var(--text);
+    font-size: 2rem;
+    margin-top: -1rem;
+}
+
+.work-together-card span {
+    color: #3183D9;
+}
+
+.work-together-card>img {
+    position: absolute;
+    top: 0;
+    right: 2rem;
+}
+/* end work together card */
+
 /* end main  */
+
+/* start footer  */
+.footer-content-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 5rem;
+    gap: 1.5rem;
+}
+
+.footer-nav {
+    list-style-type: none;
+    display: flex;
+    gap: .5rem;
+}
+
+.footer-content-box p {
+    color: var(--text-muted);
+    font-size: .875rem;
+    font-weight: 200;
+}
+
+/* end footer  */
