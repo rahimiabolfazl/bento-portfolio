@@ -1,25 +1,34 @@
 :root {
-    --page-bg : linear-gradient(46deg,rgb(15, 15, 15) 0%, rgba(14, 14, 14, 1) 100%);
+    --page-bg: linear-gradient(
+        46deg,
+        rgb(15, 15, 15) 0%,
+        rgba(14, 14, 14, 1) 100%
+    );
 
-    --card-bg : linear-gradient(-90deg,rgba(33, 33, 33, 1) 0%, rgba(19, 19, 19, 1) 50%);
-    --inner-card-bg : linear-gradient(-90deg,rgba(33, 33, 33, 1) 0%, rgba(19, 19, 19, 1) 50%); 
-    --card-radius : 1.5rem;
+    --card-bg: linear-gradient(
+        -90deg,
+        rgba(33, 33, 33, 1) 0%,
+        rgba(19, 19, 19, 1) 50%
+    );
+    --inner-card-bg: linear-gradient(
+        -90deg,
+        rgba(33, 33, 33, 1) 0%,
+        rgba(19, 19, 19, 1) 50%
+    );
+    --card-radius: 1.5rem;
 
-    --text : #fff;
-    --text-muted : #bcbcbca3;
+    --text: #fff;
+    --text-muted: #bcbcbca3;
 
     --text-overline-size: 0.75rem;
-    --text-subtitle-size: .875rem;
+    --text-subtitle-size: 0.875rem;
     --text-title-size: 1.15rem;
-
 }
-
 
 * {
     padding: 0;
     margin: 0;
 }
-
 
 /* start static styles */
 body {
@@ -53,15 +62,13 @@ body {
 .home-cards {
     background: var(--card-bg);
     position: relative;
-    /* box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px; */
     border-radius: var(--card-radius);
     overflow: hidden;
     padding: 20px;
-    
 }
 
 .home-cards::before {
-    content: '';
+    content: "";
     position: absolute;
     inset: 0;
     background-image: url(/assets/imgs/cards-bg.webp);
@@ -83,7 +90,6 @@ body {
     z-index: 1;
 }
 
-
 .card-btn {
     transform: rotate(180deg);
     position: absolute;
@@ -99,11 +105,10 @@ body {
 }
 
 .card-link::after {
-    content: '';
+    content: "";
     position: absolute;
     inset: 0;
     z-index: 3;
-
 }
 
 .home-cards:hover .card-btn {
@@ -132,20 +137,34 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
+    height: 75%;
+    width: 100%;
+}
+
+.cards-img-box img {
+    border-radius: 1rem;
+    object-fit: cover;
 }
 
 /* abou page style  */
-
 .about-page-cards {
     background: var(--card-bg);
-    /* box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px; */
     border-radius: var(--card-radius);
     overflow: hidden;
     padding: 20px;
 }
 
-/* end static styles */
+.page-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
 
+.page-title h1 {
+    color: #fff;
+    font-size: 3rem;
+}
+/* end static styles */
 
 /* start header  */
 .header-box {
@@ -153,7 +172,6 @@ body {
     align-items: center;
     justify-content: space-between;
     margin-top: 10px;
-    
 }
 
 .logo img {
@@ -170,16 +188,14 @@ body {
     transition-duration: 0.3s;
 }
 
-.btn-talk:hover{
+.btn-talk:hover {
     color: #000;
     background-color: #fff;
 }
 /* end header  */
 
 /* HOME PAGE STYLE  */
-
 /* start main  */
-
 main {
     margin: 5rem 0;
 }
@@ -189,10 +205,9 @@ main {
     grid-template-columns: repeat(4, 1fr);
     grid-template-rows: auto;
     grid-template-areas:
-    "profile-card    profile-card    more-about-card    projects-card"
-    "blog-card       services-card   services-card      socials-card" 
-    "statistics-card statistics-card work-together-card work-together-card"
-    ;
+        "profile-card    profile-card    more-about-card    projects-card"
+        "blog-card       services-card   services-card      socials-card"
+        "statistics-card statistics-card work-together-card work-together-card";
     gap: 15px;
 }
 
@@ -207,7 +222,7 @@ main {
 }
 
 .profile-card-img {
-    width:40%;
+    width: 40%;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -223,7 +238,6 @@ main {
     width: 60%;
     z-index: 1;
 }
-
 
 .profile-card-content h1 {
     color: var(--text);
@@ -281,7 +295,6 @@ main {
     border: solid 1px #6e6e6e19;
     background: var(--inner-card-bg);
     margin-bottom: 1rem;
-    
 }
 
 .social-icon-box a {
@@ -300,7 +313,7 @@ main {
 }
 
 .social-icon-box a::before {
-    content: '';
+    content: "";
     position: absolute;
     inset: 0;
     background: var(--inner-card-bg);
@@ -349,7 +362,7 @@ main {
     font-size: 2rem;
     font-weight: 800;
     display: block;
-    margin-bottom: .5rem;
+    margin-bottom: 0.5rem;
 }
 
 .statistics-card-item p {
@@ -357,7 +370,6 @@ main {
     font-size: var(--text-subtitle-size);
     width: 75%;
     text-align: center;
-    
 }
 /* end statistics card */
 
@@ -369,7 +381,6 @@ main {
     justify-content: start;
 }
 
-
 .work-together-card h2 a {
     display: block;
     text-decoration: none;
@@ -379,16 +390,15 @@ main {
 }
 
 .work-together-card span {
-    color: #3183D9;
+    color: #3183d9;
 }
 
-.work-together-card>img {
+.work-together-card > img {
     position: absolute;
     top: 0;
     right: 2rem;
 }
 /* end work together card */
-
 /* end main  */
 
 /* start footer  */
@@ -404,30 +414,27 @@ main {
 .footer-nav {
     list-style-type: none;
     display: flex;
-    gap: .5rem;
+    gap: 0.5rem;
 }
 
 .footer-content-box p {
     color: var(--text-muted);
-    font-size: .875rem;
+    font-size: 0.875rem;
     font-weight: 200;
 }
-
 /* end footer  */
 
 /* ABOUT ME PAGE STYLE  */
-
 /* start main  */
 .about-cards-grid {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
     grid-template-rows: auto;
     grid-template-areas:
-    "my-img-card             my-img-card          my-img-card          my-img-card    self-summary-title   self-summary-title    self-summary-title self-summary-title self-summary-title self-summary-title self-summary-title self-summary-title"
-    "my-img-card             my-img-card          my-img-card          my-img-card     self-summary-card    self-summary-card     self-summary-card  self-summary-card  self-summary-card  self-summary-card  self-summary-card  self-summary-card" 
-    "work-experience-card    work-experience-card work-experience-card work-experience-card  work-experience-card work-experience-card  education-card     education-card     education-card     education-card     education-card     education-card"
-    "socials-card            socials-card         socials-card         work-together-card    work-together-card   work-together-card    work-together-card work-together-card work-together-card more-about-card    more-about-card    more-about-card"
-    ;
+        "my-img-card             my-img-card          my-img-card          my-img-card    about-page-title   about-page-title    about-page-title about-page-title about-page-title about-page-title about-page-title about-page-title"
+        "my-img-card             my-img-card          my-img-card          my-img-card     self-summary-card    self-summary-card     self-summary-card  self-summary-card  self-summary-card  self-summary-card  self-summary-card  self-summary-card"
+        "work-experience-card    work-experience-card work-experience-card work-experience-card  work-experience-card work-experience-card  education-card     education-card     education-card     education-card     education-card     education-card"
+        "socials-card            socials-card         socials-card         work-together-card    work-together-card   work-together-card    work-together-card work-together-card work-together-card more-about-card    more-about-card    more-about-card";
     gap: 15px;
 }
 
@@ -445,19 +452,11 @@ main {
 }
 /* end my image card  */
 
-/* start self summary title */
-.self-summary-title {
-    grid-area: self-summary-title;
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
+/* start page title */
+.about-page-title {
+    grid-area: about-page-title;
 }
-
-.self-summary-title h1 {
-    color: #fff;
-    font-size: 3rem;
-}
-/* end self summary title */
+/* end page title */
 
 /* start self summary card  */
 .self-summary-card {
@@ -479,8 +478,8 @@ main {
 
 .self-summary-card p {
     color: var(--text);
-    font-size: .875rem;
-    opacity: .8;
+    font-size: 0.875rem;
+    opacity: 0.8;
 }
 /* end self summary card  */
 
@@ -500,7 +499,7 @@ main {
 
 .self-summary-item h3 {
     color: #fff;
-    font-size: var(--text-title-size);
+    font-size: 1rem;
     font-weight: 500;
 }
 /* end Work Experience card  */
@@ -510,6 +509,51 @@ main {
     grid-area: education-card;
 }
 /* end Education card  */
-
 /* end main  */
 
+/* WORKS PAGE STYLE  */
+/* start main  */
+.works-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(7, 1fr);
+    grid-template-areas:
+        "work-item1 works-page-title works-page-title"
+        "work-item1 work-item2       work-item3"
+        "work-item1 work-item2       work-item3"
+        "work-item4 work-item2       work-item3"
+        "work-item4 work-item5       work-item6"
+        "work-item4 work-item5       work-item6"
+        "work-item4 work-item5       work-item6";
+    gap: 25px;
+}
+
+.works-page-title {
+    grid-area: works-page-title;
+}
+
+/* work item  */
+.work-item1 {
+    grid-area: work-item1;
+}
+
+.work-item2 {
+    grid-area: work-item2;
+}
+
+.work-item3 {
+    grid-area: work-item3;
+}
+
+.work-item4 {
+    grid-area: work-item4;
+}
+
+.work-item5 {
+    grid-area: work-item5;
+}
+
+.work-item6 {
+    grid-area: work-item6;
+}
+/* end main  */
